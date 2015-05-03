@@ -3,4 +3,4 @@ When an attacker is so powerful, there is need to hide all the important stuff. 
 
 White-box_cipher_java is java implementation of cipher WBAES+. This cipher is based on WBAES, just few [changes](https://github.com/xbacinsk/White-box_cipher_java/wiki/Improvements) were made to make it resistant against known white-box attacks.
 
-Implementation includes a JCE Provider, so after creating the .jar file from source code, basic Java Crypto API can be used to encryption/decryption.
+Implementation includes a JCE Provider, so after creating the .jar file from source code, basic [Java Crypto API](https://github.com/xbacinsk/White-box_cipher_java/wiki/JCA-usage) can be used to encryption/decryption.
